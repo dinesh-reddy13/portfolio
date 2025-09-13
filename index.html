@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+</head>
+
+<body>
+    <div></div>
+    <header>
+        <div class="nav-container">
+            <nav class="navbar">
+                <h1><span>D</span>inesh<span>R</span>eddy</h1>
+                <ul class="tabs">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                </ul>
+                <div class="btns">
+                    <button class="toggle-theme"><i class="material-icons">light_mode</i></button>
+                    <a href="#contact">contact me</a>
+                    <button class="toggle-menu" onclick="menuToggler()"><i class="material-icons"
+                            id="menu-toggler-btn">menu</i></button>
+                </div>
+            </nav>
+            <nav class="menu">
+                <ul class="menu-tabs">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container">
+                <span class="blur blur1"></span>
+                <div class="box box1">
+                    <div class="greet">
+                        <b>Hello!</b>
+                        <h1>I'm <span class="name">Dinesh reddy</span></h1>
+                        <div class="typewriter">
+                            I'm a <span class="text">Software Engineer.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <img class="profile-img" src="assets/myProfile.jpg" alt="profile picture">
+
+                <div class="box box2">
+                    <p>A passionate <b>Software Engineer</b> who loves building scalable web apps, solving real-world
+                        problems,
+                        and turning ideas into impactful digital solutions.</p>
+                    <p class="tagline">
+                        Skilled in <b>C++, Web Development</b> — always eager to learn and grow 🚀
+                    </p>
+                    <div class="wrapper">
+                        <div class="social-links">
+                            <a href="#"><img src="assets/github.svg" alt="github link"></a>
+                            <a href="#"><img src="assets/linkedin.svg" alt="linkedin link"></a>
+                            <a href="#"><img src="assets/twitter.svg" alt="gmail link"></a>
+                        </div>
+                    </div>
+                    <button id="cv" class="resume" onclick="downloadPdf()"><span
+                            class="material-symbols-outlined">download</span>Download CV</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-hero" id="about">
+            <div class="container">
+                <div class="about-head">
+                    <i class="material-symbols-outlined">identity_platform</i>
+                    <h1>About me</h1>
+                </div>
+                <p>
+                    I have always been curious about how software applications and computers work. This curiosity
+                    inspired me to take up Computer Science Engineering and explore the world of technology and
+                    development.
+                    Through my coursework, I have gained skills in C++, Data Structures & Algorithms and web technology.
+                    I have worked on projects several projects, which enhanced my problem-solving and full-stack
+                    development abilities.
+                    I believe in continuous learning, building, and growing whether it’s through coding challenges,
+                    collaborative projects, or exploring new technologies. I am eager to apply my knowledge in
+                    internships or software development opportunities, where I can contribute to impactful projects
+                    while sharpening my skills and expanding my expertise.
+                </p>
+                <div class="lang-head">
+                    <i class="material-icons">language</i>
+                    <h3>Spoken Languages</h3>
+                </div>
+                <hr />
+                <div class="lang-container">
+                    <b>English</b>
+                    <p>Professional working proficiency. Comfortable in academic and professional communication.</p>
+                    <hr />
+                    <b>Telugu</b>
+                    <p>Mother tongue. Full linguistic and cultural fluency</p>
+                </div>
+                <div class="hobbies-head">
+                    <span class="material-icons">interests</span>
+                    <h3>Hobbies</h3>
+                </div>
+                <hr />
+                <p>When I'm not coding, you’ll find me <b>playing video games, badminton</b>, <b>exploring new tech
+                        trends</b>, or <b>listening to music</b>. 🎶🏏💻</p>
+            </div>
+        </section>
+
+        <section class="hero-education" id="education">
+            <div class="container">
+                <div class="education-head">
+                    <span class="material-icons">&#xe80c</span>
+                    <h1>Education</h1>
+                </div>
+                <div class="edu-card">
+                    <div class="edu-head edu">
+                        <img src="assets/monitor.svg" style="border: 1px solid #1e62f6;" alt="">
+                        <h3>Bachelor of Technology in Computer Science</h3>
+                    </div>
+                    <hr />
+                    <div class="edu-content edu">
+                        <img src="assets/karunya-logo.jpg" alt="">
+                        <div>
+                            <p>Karunya Institute of Technology and Sciences • 2023 – 2027</p>
+                            <p>• cgpa - 8.6</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="edu-card">
+                    <div class="edu-head edu">
+                        <img src="assets/book-open.svg" style="border: 1px solid violet;" alt="">
+                        <h3>Higher Secondary School</h3>
+                    </div>
+                    <hr />
+                    <div class="edu-content edu">
+                        <img src="assets/narayana-logo.jpg" alt="">
+                        <div>
+                            <p>Narayana Junior Collage • 2023 – 2027</p>
+                            <p>• Grade - 96%</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="edu-card">
+                    <div class="edu-head edu">
+                        <img src="assets/book.svg" style="border: 1px solid orange;" alt="">
+                        <h3>Secondary School</h3>
+                    </div>
+                    <hr />
+                    <div class="edu-content edu">
+                        <img src="assets/bell&bennet-logo.jpg" alt="">
+                        <div>
+                            <p>Bell and Bennett High School • 2023 – 2027</p>
+                            <p>• Grade - 10</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="hero-skills" id="skills">
+            <div class="skill-head">
+                <!-- <i class="material-symbols-outlined">lightbulb_2</i> -->
+                <span class="material-symbols-outlined">workspaces</span>
+                <h1>Skills</h1>
+            </div>
+            <div class="container">
+                <div class="align-left">
+                    <div class="web-tech skill">
+                        <div class="skill-type">
+                            <img src="assets/code.svg" style="border: 1px solid rgb(46, 67, 190);" alt="">
+                            <h3>Web Technologies</h3>
+                        </div>
+                        <hr />
+                        <div class="wrapper">
+                            <div><i class="devicon-html5-plain colored"></i></div>
+                            <div><i class="devicon-css3-plain colored"></i></div>
+                            <div><i class="devicon-tailwindcss-plain-wordmark colored"></i></div>
+                            <div><i class="devicon-react-original colored"></i></div>
+                            <i class="devicon-nodejs-plain-wordmark colored"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="align-right">
+                    <div class="program-langs skill">
+                        <div class="skill-type">
+                            <span>{ }</span>
+                            <h3> Programming</h3>
+                        </div>
+                        <hr />
+                        <div class="wrapper">
+                            <i class="devicon-cplusplus-plain colored"></i>
+                            <i class="devicon-python-plain colored"></i>
+                            <i class="devicon-javascript-plain colored"></i>
+                            <i class="devicon-java-plain"></i>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="align-left">
+                    <div class="tools skill">
+                        <div class="skill-type">
+                            <img src="assets/tool.svg" style="border: 1px solid #29ad1d;" alt="">
+                            <h3>Tools</h3>
+                        </div>
+                        <hr />
+                        <div class="wrapper">
+                            <div><i class="devicon-git-plain colored"></i></div>
+                            <div><i class="devicon-github-original"></i></div>
+                            <div><i class="devicon-vscode-plain colored"></i></div>
+                            <div><i class="devicon-docker-plain colored"></i></div>
+
+                            <i class="devicon-figma-plain"></i>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="hero-projects" id="projects">
+            <div class="projects-head">
+                <i class="material-icons">lightbulb</i>
+                <h1>Projects</h1>
+            </div>
+            <div class="container">
+                <div class="project-1 project">
+                    <div class="project-info">
+                        <h3>Portfolio</h3>
+                        <p>A personal website to showcase my skills, projects, and resume.Built using: HTML, CSS,
+                            JavaScript</p>
+                    </div>
+                    <div class="project-slider">
+                        <div class="slides">
+                            <img src="assets/img1.png" class="slide" alt="">
+                            <img src="assets/img2.png" class="slide" alt="">
+                            <img src="assets/img3.png" class="slide" alt="">
+                            <img src="assets/img4.png" class="slide" alt="">
+                            <img src="assets/img5.png" class="slide" alt="">
+                        </div>
+                        <button class="next" onclick="next()"><span
+                                class="material-icons">keyboard_arrow_right</span></button>
+                        <button class="prev" onclick="prev()"><span
+                                class="material-icons">keyboard_arrow_left</span></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="hero-contact" id="contact">
+            <div class="connect-head">
+                <i class="material-symbols-outlined">handshake</i>
+                <h1>Let's work togather</h1>
+            </div>
+            <div class="container">
+                <div class="message">
+                    <h3>Send a message</h3>
+                    <div class="input-fields">
+                        <div class="wrapper">
+                            <h4>Your Name</h4>
+                            <input type="text">
+                        </div>
+
+                        <div class="wrapper">
+                            <h4>Your Email</h4>
+                            <input type="email">
+                        </div>
+                        <div class="wrapper">
+                            <h4>Subject</h4>
+                            <input type="text">
+                        </div>
+
+                        <div class="">
+                            <h4>Message</h4>
+                            <textarea name="" id="" placeholder="Type your message here..."></textarea>
+                        </div>
+                        <button>Send Message</button>
+
+                    </div>
+                </div>
+
+                <div class="conn-contact">
+                    <div class="contact-info">
+                        <h1>contact information</h1>
+                        <div class="wrapper">
+                            <div class="contact">
+                                <i class="material-symbols-outlined"
+                                    style="color: skyblue;border: 1px solid skyblue;">mail</i>
+                                <span>
+                                    <b>Email</b>
+                                    <p>dineshreddy.bijjam@gmail.com</p>
+                                </span>
+                            </div>
+                            <div class="contact">
+                                <i class="material-symbols-outlined"
+                                    style="color: green;border: 1px solid green;">phone</i>
+                                <span>
+                                    <b>Phone</b>
+                                    <p>+91 1234567890</p>
+                                </span>
+                            </div>
+                            <div class="contact">
+                                <i class="material-symbols-outlined"
+                                    style="color: violet;border: 1px solid violet;">location_on</i>
+                                <span>
+                                    <b>Location</b>
+                                    <p>ongole, Andhra pradesh</p>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="overview">
+            <h3>
+                <span>D</span>inesh<span>R</span>eddy
+            </h3>
+            <p>A passionate <b>Software Engineer</b> who loves building scalable web apps, solving real-world problems,
+                and turning ideas into impactful digital solutions.
+            </p>
+            <button>Download Resume</button>
+        </div>
+        <div class="quick-links">
+            <h3>Quick Links</h3>
+            <div>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+            </div>
+        </div>
+
+        <div class="contact">
+            <h3>contact</h3>
+            <div class="wrapper">
+                <div>
+                    <i class="material-symbols-outlined" style="color: skyblue;border: 1px solid skyblue;">mail</i>
+                    <p>dinesh@gmail.com</p>
+
+                </div>
+                <div>
+                    <i class="material-symbols-outlined" style="color: green;border: 1px solid green;">phone</i>
+                    <p>+91 1234567890</p>
+                </div>
+                <div>
+                    <i class="material-symbols-outlined" style="color: violet;border: 1px solid violet;">location_on</i>
+                    <p>Ongole, Andhra Pradesh</p>
+                </div>
+            </div>
+        </div>
+        <div class="rights">
+            <p>&copy; DineshReddy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
